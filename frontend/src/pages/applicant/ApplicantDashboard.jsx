@@ -92,7 +92,7 @@ export const ApplicantDashboard = () => {
         <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
           <div className="flex items-center justify-between mb-3">
             <span className="text-xs font-semibold text-slate-500 uppercase">Total Applications</span>
-            <div className="p-2 bg-blue-50 text-blue-600 rounded-lg">
+            <div className="p-2 bg-slate-100 text-slate-700 rounded-lg">
               <FileText className="w-4 h-4" />
             </div>
           </div>
@@ -112,11 +112,11 @@ export const ApplicantDashboard = () => {
         <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">
           <div className="flex items-center justify-between mb-3">
             <span className="text-xs font-semibold text-slate-500 uppercase">Sanctioned / Approved</span>
-            <div className="p-2 bg-emerald-50 text-emerald-600 rounded-lg">
+            <div className="p-2 bg-purple-50 text-purple-700 rounded-lg">
               <CheckCircle className="w-4 h-4" />
             </div>
           </div>
-          <div className="text-2xl font-bold text-emerald-600">{approvedCount}</div>
+          <div className="text-2xl font-bold text-purple-700">{approvedCount}</div>
         </div>
 
         <div className="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs">

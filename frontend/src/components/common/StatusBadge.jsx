@@ -19,7 +19,7 @@ export const StatusBadge = ({ status, size = 'sm' }) => {
     },
     SUBMITTED: {
       label: 'Submitted',
-      bg: 'bg-blue-50 text-blue-700 border-blue-200',
+      bg: 'bg-brand-50 text-brand-700 border-brand-200',
       icon: Clock,
     },
     UNDER_REVIEW: {
@@ -34,7 +34,7 @@ export const StatusBadge = ({ status, size = 'sm' }) => {
     },
     RECOMMENDED_APPROVAL: {
       label: 'Recommended for Approval',
-      bg: 'bg-emerald-50 text-emerald-800 border-emerald-300',
+      bg: 'bg-purple-50 text-purple-800 border-purple-300',
       icon: ArrowUpRight,
     },
     RECOMMENDED_REJECTION: {
@@ -44,7 +44,7 @@ export const StatusBadge = ({ status, size = 'sm' }) => {
     },
     APPROVED: {
       label: 'Approved',
-      bg: 'bg-green-100 text-green-900 border-green-300 font-semibold',
+      bg: 'bg-purple-100 text-purple-900 border-purple-300 font-semibold',
       icon: CheckCircle,
     },
     REJECTED: {
@@ -60,7 +60,7 @@ export const StatusBadge = ({ status, size = 'sm' }) => {
     },
     PAID: {
       label: 'Paid',
-      bg: 'bg-emerald-50 text-emerald-800 border-emerald-300',
+      bg: 'bg-purple-50 text-purple-800 border-purple-300',
       icon: CheckCircle,
     },
     OVERDUE: {

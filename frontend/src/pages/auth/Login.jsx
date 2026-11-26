@@ -122,7 +122,7 @@ export const Login = () => {
               <button
                 type="button"
                 onClick={() => fillDemoAccount('applicant@lms.local', 'Password@123')}
-                className="p-2 border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50 rounded-lg text-left transition-colors"
+                className="p-2 border border-slate-200 hover:border-amber-500 hover:bg-amber-50 rounded-lg text-left transition-colors"
               >
                 <div className="text-[11px] font-bold text-slate-800">Applicant</div>
                 <div className="text-[9px] text-slate-500 truncate">Rahul Sharma</div>
@@ -131,7 +131,7 @@ export const Login = () => {
               <button
                 type="button"
                 onClick={() => fillDemoAccount('officer@lms.local', 'Password@123')}
-                className="p-2 border border-slate-200 hover:border-blue-500 hover:bg-blue-50 rounded-lg text-left transition-colors"
+                className="p-2 border border-slate-200 hover:border-brand-500 hover:bg-brand-50 rounded-lg text-left transition-colors"
               >
                 <div className="text-[11px] font-bold text-slate-800">Credit Officer</div>
                 <div className="text-[9px] text-slate-500 truncate">David Kumar</div>

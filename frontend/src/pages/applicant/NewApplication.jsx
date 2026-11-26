@@ -416,8 +416,8 @@ export const NewApplication = () => {
       )}
 
       {successMsg && (
-        <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs rounded-xl font-medium flex items-center gap-2">
-          <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-600" />
+        <div className="mb-6 p-4 bg-purple-50 border border-purple-200 text-purple-800 text-xs rounded-xl font-medium flex items-center gap-2">
+          <CheckCircle2 className="w-4 h-4 shrink-0 text-purple-600" />
           <span>{successMsg}</span>
         </div>
       )}
@@ -703,7 +703,7 @@ export const NewApplication = () => {
               <div className="border border-dashed border-slate-300 rounded-2xl p-5 bg-slate-50/50 hover:bg-slate-50 transition-colors">
                 <div className="flex items-center justify-between mb-3">
                   <h4 className="text-sm font-bold text-slate-800">1. Identity Proof *</h4>
-                  <span className="text-[10px] font-semibold uppercase px-2 py-0.5 rounded bg-blue-100 text-blue-700">
+                  <span className="text-[10px] font-semibold uppercase px-2 py-0.5 rounded bg-purple-100 text-purple-700">
                     Mandatory
                   </span>
                 </div>
@@ -728,7 +728,7 @@ export const NewApplication = () => {
               <div className="border border-dashed border-slate-300 rounded-2xl p-5 bg-slate-50/50 hover:bg-slate-50 transition-colors">
                 <div className="flex items-center justify-between mb-3">
                   <h4 className="text-sm font-bold text-slate-800">2. Income Proof *</h4>
-                  <span className="text-[10px] font-semibold uppercase px-2 py-0.5 rounded bg-blue-100 text-blue-700">
+                  <span className="text-[10px] font-semibold uppercase px-2 py-0.5 rounded bg-purple-100 text-purple-700">
                     Mandatory
                   </span>
                 </div>
@@ -899,7 +899,7 @@ export const NewApplication = () => {
               type="button"
               onClick={handleSubmitApplication}
               disabled={loading}
-              className="inline-flex items-center gap-2 px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-sm font-bold shadow-md transition-colors disabled:opacity-50"
+              className="inline-flex items-center gap-2 px-6 py-2.5 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-sm font-bold shadow-md transition-colors disabled:opacity-50"
             >
               {loading ? 'Submitting Application...' : 'Confirm & Submit Application'}
               <CheckCircle2 className="w-4 h-4" />

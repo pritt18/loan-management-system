@@ -199,7 +199,7 @@ export const ReviewQueue = () => {
                         <span
                           className={`inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold ${
                             app.eligibilityCheck.isEligible
-                              ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                              ? 'bg-purple-50 text-purple-700 border border-purple-200'
                               : 'bg-rose-50 text-rose-700 border border-rose-200'
                           }`}
                         >

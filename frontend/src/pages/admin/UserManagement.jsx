@@ -91,9 +91,9 @@ export const UserManagement = () => {
   };
 
   const roleStyles = {
-    APPLICANT: 'bg-emerald-50 text-emerald-800 border-emerald-200',
-    LOAN_OFFICER: 'bg-blue-50 text-blue-800 border-blue-200',
-    ADMIN: 'bg-purple-50 text-purple-800 border-purple-200',
+    APPLICANT: 'bg-amber-50 text-amber-800 border-amber-300',
+    LOAN_OFFICER: 'bg-violet-50 text-violet-800 border-violet-300',
+    ADMIN: 'bg-slate-900 text-slate-100 border-slate-700',
   };
 
   return (
@@ -116,8 +116,8 @@ export const UserManagement = () => {
       </div>
 
       {success && (
-        <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs rounded-xl font-medium flex items-center gap-2">
-          <CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
+        <div className="mb-6 p-4 bg-purple-50 border border-purple-200 text-purple-800 text-xs rounded-xl font-medium flex items-center gap-2">
+          <CheckCircle className="w-4 h-4 text-purple-600 shrink-0" />
           <span>{success}</span>
         </div>
       )}
@@ -242,13 +242,13 @@ export const UserManagement = () => {
                         <span
                           className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium border ${
                             u.isActive
-                              ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                              ? 'bg-purple-50 text-purple-700 border-purple-200'
                               : 'bg-rose-50 text-rose-700 border-rose-200'
                           }`}
                         >
                           {u.isActive ? (
                             <>
-                              <CheckCircle className="w-3 h-3 text-emerald-600" />
+                              <CheckCircle className="w-3 h-3 text-purple-600" />
                               Active
                             </>
                           ) : (
@@ -271,7 +271,7 @@ export const UserManagement = () => {
                           className={`px-3 py-1 rounded-lg text-xs font-semibold border transition-colors ${
                             u.isActive
                               ? 'bg-rose-50 text-rose-700 hover:bg-rose-100 border-rose-200 disabled:opacity-40'
-                              : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border-emerald-200 disabled:opacity-40'
+                              : 'bg-purple-50 text-purple-700 hover:bg-purple-100 border-purple-200 disabled:opacity-40'
                           }`}
                         >
                           {u.isActive ? 'Deactivate' : 'Activate'}

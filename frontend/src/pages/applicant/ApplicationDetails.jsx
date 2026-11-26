@@ -157,7 +157,7 @@ export const ApplicationDetails = () => {
           </div>
 
           {responseSuccess ? (
-            <div className="p-3.5 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-xl">
+            <div className="p-3.5 bg-purple-100 text-purple-800 text-xs font-semibold rounded-xl">
               {responseSuccess}
             </div>
           ) : (
@@ -317,7 +317,7 @@ export const ApplicationDetails = () => {
               <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-4">
                 <div>
                   <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
-                    <CheckCircle className="w-5 h-5 text-emerald-600" />
+                    <CheckCircle className="w-5 h-5 text-brand-600" />
                     Sanctioned Repayment Schedule (Amortization)
                   </h3>
                   <p className="text-xs text-slate-500">
@@ -326,7 +326,7 @@ export const ApplicationDetails = () => {
                 </div>
                 <button
                   onClick={handleDownloadCsv}
-                  className="px-3 py-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-lg text-xs font-semibold hover:bg-emerald-100"
+                  className="px-3 py-1.5 bg-brand-50 text-brand-800 border border-brand-200 rounded-lg text-xs font-semibold hover:bg-brand-100"
                 >
                   Download Schedule
                 </button>

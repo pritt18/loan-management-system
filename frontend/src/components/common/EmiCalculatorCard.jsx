@@ -79,7 +79,7 @@ export const EmiCalculatorCard = ({
         </div>
         <div className="p-3 bg-slate-800/40 rounded-xl border border-slate-700/40">
           <span className="text-[11px] text-slate-400 block">Total Amount</span>
-          <span className="text-sm font-semibold text-emerald-400">
+          <span className="text-sm font-semibold text-brand-300">
             ₹{totalPayable.toLocaleString('en-IN')}
           </span>
         </div>
