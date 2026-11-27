@@ -152,7 +152,8 @@ export const StaffApplicationView = () => {
   };
 
   const handleDownloadCsv = () => {
-    window.open(`/api/v1/loans/${id}/export`, '_blank');
+    const apiBase = import.meta.env.VITE_API_BASE_URL || '';
+    window.open(`${apiBase}/api/v1/loans/${id}/export`, '_blank');
   };
 
   if (loading) {

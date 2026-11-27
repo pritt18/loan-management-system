@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import path from 'path';
+import fs from 'fs';
 import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import loanRoutes from './routes/loanRoutes.js';
@@ -38,6 +39,25 @@ app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/users', apiLimiter, userRoutes);
 app.use('/api/v1/loans', apiLimiter, loanRoutes);
 app.use('/api/v1/notifications', apiLimiter, notificationRoutes);
+
+// Serve frontend production build if available (supports unified single-service deployment)
+const possibleFrontendPaths = [
+  path.resolve(process.cwd(), '../frontend/dist'),
+  path.resolve(process.cwd(), 'frontend/dist'),
+  path.resolve(process.cwd(), 'dist'),
+];
+
+const frontendDistPath = possibleFrontendPaths.find((p) => fs.existsSync(p));
+
+if (frontendDistPath) {
+  app.use(express.static(frontendDistPath));
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api') || req.path.startsWith('/uploads')) {
+      return next();
+    }
+    res.sendFile(path.join(frontendDistPath, 'index.html'));
+  });
+}
 
 // Error Handling
 app.use(notFoundHandler);

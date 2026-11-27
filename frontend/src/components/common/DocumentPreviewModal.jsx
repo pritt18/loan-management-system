@@ -5,7 +5,8 @@ export const DocumentPreviewModal = ({ document, onClose }) => {
   if (!document) return null;
 
   const isPdf = document.mimeType === 'application/pdf' || document.originalName.toLowerCase().endsWith('.pdf');
-  const fileUrl = document.path.startsWith('http') ? document.path : document.path;
+  const apiBase = import.meta.env.VITE_API_BASE_URL || '';
+  const fileUrl = document.path.startsWith('http') ? document.path : `${apiBase}${document.path}`;
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
